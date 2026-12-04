@@ -50,13 +50,6 @@ easyeda.com is more than a software download site — it is the international en
 ### Download
 
 - [Download Page (All Platforms)](https://easyeda.com/page/download): Windows (x64/arm64/Windows 7), Linux (x64/arm64), macOS (x64/arm64), plus tutorial PDFs.
-- EasyEDA Pro installers (each link always points to the latest release):
-    - [Windows x64](https://easyeda.com/files/easyeda-pro-windows-x64.exe): for Windows 10/11 (x64).
-    - [Windows 7 x64](https://easyeda.com/files/easyeda-pro-windows7-x64.exe): for Windows 7 (x64).
-    - [Windows arm64](https://easyeda.com/files/easyeda-pro-windows-arm64.exe): for Windows 10/11 (arm64).
-    - [macOS arm64](https://easyeda.com/files/easyeda-pro-mac-arm64.zip): for macOS 11 (arm64).
-    - [macOS x64](https://easyeda.com/files/easyeda-pro-mac-x64.zip): for macOS 11 (x64).
-    - [Linux x64](https://easyeda.com/files/easyeda-pro-linux-x64.zip): for Linux 4.9 (x64).
 - [EasyEDA Pro — Online Editor](https://pro.easyeda.com/editor): Full Pro features in the browser, no installation required.
 - [EasyEDA Std — Online Editor](https://easyeda.com/editor): The Std edition is primarily used online; maintenance mode, recommended only for existing Std projects.
 
@@ -128,13 +121,6 @@ lceda.cn 不只是一个软件下载站，而是“设计—选型—制造”�
 ### 下载
 
 - [专业版下载页面（全平台）](https://lceda.cn/page/download)：Windows (x64/arm64/Windows 7)、Linux (x64/arm64/loong64/sw64)、macOS (x64/arm64)，以及教程PDF。
-- 嘉立创EDA专业版安装包直接下载，始终指向最新发布版本：
-    - [ Windows x64位 ](https://lceda.cn/files/lceda-pro-windows-x64.exe)：适用于 Windows 10/11 (x64)
-    - [ Windows7 x64位 ](https://lceda.cn/files/lceda-pro-windows7-x64.exe)：适用于 Windows 7 (x64)
-    - [ Windows arm64位 ](https://lceda.cn/files/lceda-pro-windows-arm64.exe)：适用于 Windows 10/11 (arm64)
-    - [ macOS arm64位 ](https://lceda.cn/files/lceda-pro-mac-arm64.zip)：适用于 macOS 11 (arm64)
-    - [ macOS x64位 ](https://lceda.cn/files/lceda-pro-mac-x64.zip)：适用于 macOS 11 (x64)
-    - [ Linux x64位 ](https://lceda.cn/files/lceda-pro-linux-x64.zip)：适用于 Linux 4.9 (x64)
 - [专业版在线编辑器](https://pro.lceda.cn/editor)：无需安装，浏览器直接使用专业版全部功能。
 - [标准版在线编辑器](https://lceda.cn/editor)：标准版以浏览器在线使用为主；已进入维护阶段，仅建议用于已有标准版工程。
 
