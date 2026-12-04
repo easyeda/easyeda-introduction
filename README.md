@@ -4,7 +4,7 @@
 >
 > 嘉立创EDA（国内版）与 EasyEDA（海外版）简介。
 
-**Language / 语言：** [English](#english) · [中文](#中文)
+ [English](#english) | [中文](#中文)
 
 ---
 
