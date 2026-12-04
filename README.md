@@ -1,4 +1,4 @@
-# EasyEDA Introduction 
+# EasyEDA Introduction 嘉立创EDA介绍
 
 > A brief introduction to **EasyEDA** (international edition) and **嘉立创EDA / LCEDA** (China edition).
 >
